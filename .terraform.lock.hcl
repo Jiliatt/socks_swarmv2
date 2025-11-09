@@ -1,0 +1,42 @@
+# This file is maintained automatically by "terraform init".
+# Manual edits may be lost in future updates.
+
+provider "registry.terraform.io/hashicorp/null" {
+  version = "3.2.4"
+  hashes = [
+    "h1:hkf5w5B6q8e2A42ND2CjAvgvSN3puAosDmOJb3zCVQM=",
+    "zh:59f6b52ab4ff35739647f9509ee6d93d7c032985d9f8c6237d1f8a59471bbbe2",
+    "zh:78d5eefdd9e494defcb3c68d282b8f96630502cac21d1ea161f53cfe9bb483b3",
+    "zh:795c897119ff082133150121d39ff26cb5f89a730a2c8c26f3a9c1abf81a9c43",
+    "zh:7b9c7b16f118fbc2b05a983817b8ce2f86df125857966ad356353baf4bff5c0a",
+    "zh:85e33ab43e0e1726e5f97a874b8e24820b6565ff8076523cc2922ba671492991",
+    "zh:9d32ac3619cfc93eb3c4f423492a8e0f79db05fec58e449dee9b2d5873d5f69f",
+    "zh:9e15c3c9dd8e0d1e3731841d44c34571b6c97f5b95e8296a45318b94e5287a6e",
+    "zh:b4c2ab35d1b7696c30b64bf2c0f3a62329107bd1a9121ce70683dec58af19615",
+    "zh:c43723e8cc65bcdf5e0c92581dcbbdcbdcf18b8d2037406a5f2033b1e22de442",
+    "zh:ceb5495d9c31bfb299d246ab333f08c7fb0d67a4f82681fbf47f2a21c3e11ab5",
+    "zh:e171026b3659305c558d9804062762d168f50ba02b88b231d20ec99578a6233f",
+    "zh:ed0fe2acdb61330b01841fa790be00ec6beaac91d41f311fb8254f74eb6a711f",
+  ]
+}
+
+provider "registry.terraform.io/yandex-cloud/yandex" {
+  version     = "0.149.0"
+  constraints = "~> 0.149.0"
+  hashes = [
+    "h1:fKYV5Qx4BF6GVmMg+T6Ky/xE3hxTgtLmusI+vLRel+o=",
+    "zh:0152e584c20b58a75407c9c11c75890d0b2af66aa59d973d11ff3ef8e4617ff6",
+    "zh:032e870d04f1fe8eba5378b53d4638a2c6a3bb93138195bdfb2a5be1f49bd292",
+    "zh:171b30328774c96bcca252cd59a65b308f0234e3fbe489857b40426e86a60de7",
+    "zh:44d55cd9b58b1d41e983c3ccea7d62cd5743794640ceafb6e4ef7a0f6906ba58",
+    "zh:56b8daadf94283a6e16bbf3ceb14c440e1d7e661abfa9170886871261ce97aea",
+    "zh:68348192de5f35b073700cb165a753f7c5a79de918b40d21965afce75aadf687",
+    "zh:784b23b0390ea6e2e622a3f904d6f3f679e19f4761a4237f519fe9568650f97e",
+    "zh:7e34e0b72ae091b4c53357fc9b9f8990b890446ece357ec29814804e0635c895",
+    "zh:8a365190ad1281f03eac4ab13545e53164bef7cc183e587d2351595a610487f0",
+    "zh:c014b504bbf92379f691b35c308be86e8681e33ac4c88ab68de11e0ecd492509",
+    "zh:e243462385dde467c4a43afab04d2648972602e4feedfa465e4364a577c7cf9a",
+    "zh:f9d2a3a01817a659e9890225083be4442cdb308c267838d13ae2840d13d4cf3b",
+    "zh:fc6e03224abe2d2ddf34109734f02329fa9d366ce9dfd1e710f6b4406f028f37",
+  ]
+}
